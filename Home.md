@@ -1,0 +1,2 @@
+Welcome to the MyLocation wiki!
+![current_location_screenshot](https://github.com/aftab-ansari/MyLocation/tree/master/apk%20wth%20screenshot/Screenshot_2018-08-03-01-45-47-931_com.example.aftab.mylocation.png)
